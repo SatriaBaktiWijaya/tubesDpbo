@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- You may freely edit this file to add structure to the build -->
+<!-- or customize the build process. -->
+<!-- For list of available properties, see the build.xml file -->
+<!-- in the Project Properties dialog. -->
+<project name="tubes" default="default" basedir=".">
+    <description>Builds, tests, and runs the project tubes.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
